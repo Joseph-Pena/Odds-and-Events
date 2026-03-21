@@ -1,0 +1,6 @@
+.numberBox {
+    display: flex;
+    border: 1px black solid;
+    padding: 15px;
+    border-radius: 5px;
+}
